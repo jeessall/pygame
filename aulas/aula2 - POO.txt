@@ -1,0 +1,92 @@
+POO
+
+class -a classe para criar o objeto
+__init__ - instancia o objeto, metodo
+self - se refere ao objeto
+def - uma função
+pass - palavra python para 
+não inserir instrução nenhuma
+
+objeto rex
+rex = dog()
+print (rex)
+
+atibuto com valor fixo
+class dog:
+ def __INIT__(self): metodo especial
+  self.age = 5 me refiro a idade 5
+
+usando o atributo rex
+rex = dog()
+print(f"A idade do rex é: {rex.age}")
+
+class dog: 
+ def __init__(self, age):
+ self.age = age
+
+rex = dog(10)
+print(f"A idade do rex é: {rex.age}"
+
+class dog:
+ family = 'canidea'
+ def __init__(self,age):
+ self.age =age
+
+rex = dog(10)
+print(f'A idade do rex é: {rex.age} e a 
+pertence a familia: {rex.family}')
+
+rex é um objeto
+class é onde se tem os atributos
+onde nosso objeto pode usar 
+esses atributos
+podemos definir os tipos dos 
+nossos metodos
+
+usando nome do objeto mais a classe e
+o metodo
+ex: {rex.__class__.__name__} vai retornar
+de qual classe esse meu objeto é em string
+por conta do metodo __name__
+
+para proteger um atributo usa __ para não
+ser acessado no nosso codigo, uma segurança
+
+Usando heranças
+class Animal:
+ def __init__(self, age: int, height: int,
+weight: int, position: tuple):
+ self.age = age
+ self.height = height
+ self.weight = weight
+ self.position: tuple = position 
+#position_x position_y
+ 
+ def move_x(self):
+ self.position[0] += 1
+
+ def move_y(self):
+ self.position[1] += 1
+
+class dog(Animal):
+ def __init__(self, age: int, height: int,
+weight: int, position: tuple):
+ super().__init__(age, height, weight, 
+position)
+ def move_z(self):
+ self.position[2] += 2
+
+#super() é usado para chamar a classe pai
+e o construtor da classe pai __init__
+ou podemos usar direto a classe animal 
+para chamar a classe pai
+
+UML - diagramação usamos o aplicativo
+starUML bem intuitivo e facil de usar
+
+dentro satrUML podemos usar extensões para
+gerar codigos atraves do diagrama, como
+uma extensão python
+
+
+

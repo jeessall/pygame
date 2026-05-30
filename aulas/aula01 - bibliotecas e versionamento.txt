@@ -1,0 +1,32 @@
+biblioteca conjunto de modulos e funções 
+podem ser utilizadas para ampliar 
+o uso da linguagem
+
+
+processamento de dados - numpy(tem metodos para savar txt
+e decidir formato e delimitador)
+
+visualização de graficos - plotly express
+
+comunicação de rede - 
+
+aprendizagem de maquina - machine learning 
+
+manipulação de arquivo -
+
+criação de jogos - pygame
+
+
+usando bibliotecas
+
+biblioteca time -
+otimiza buscas e pesquisas no banco
+
+introdução ao git - o git faz todo 
+o versionamento do codigo
+podendo voltar em pontos especificos 
+da aplicação, como por exemplo voltar 
+a versão do codigo 
+
+
+

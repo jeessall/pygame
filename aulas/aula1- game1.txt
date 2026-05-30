@@ -1,0 +1,39 @@
+aula01 - game 1
+
+vamos usar: 
+pycharm
+biblioteca pygame
+spirits são as imagens do jogo
+sons
+
+imagens - 
+
+https://craftpix.net/
+https://opengameart.org/
+
+sons -
+
+https://freesound.org
+
+ativar a venv(ambiente virtual)
+
+aula minuto 33
+import numpy as np
+import pygame
+import time
+
+pygame.init()
+
+#varial para abrir a janela que vamos trabalhar
+window = pygame.display.set_mode(size=(800, 600))
+
+#criar um loop pass para o jogo não fechar
+while True:
+    #chegacar todos os eventos
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            pygame.quit() #fecha a janela
+            quit() #fecha o pygame
+
+
+
